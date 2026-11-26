@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-26T12:05:36.694Z",
+  "freshness": {
+    "state": "fresh",
+    "maxAgeMinutes": 15,
+    "unknownAfterMinutes": 60
+  },
+  "overall": {
+    "state": "operational",
+    "label": "All systems operational",
+    "summary": "All Attomus monitored services are operating normally."
+  },
+  "confidence": "low",
+  "components": [
+    {
+      "id": "website",
+      "name": "Website",
+      "description": "Attomus public website",
+      "critical": true,
+      "state": "operational",
+      "consecutiveFailures": 0,
+      "note": null
+    },
+    {
+      "id": "support-portal",
+      "name": "Support portal",
+      "description": "Customer support portal",
+      "critical": true,
+      "state": "operational",
+      "consecutiveFailures": 0,
+      "note": null
+    },
+    {
+      "id": "support-forms",
+      "name": "Support forms",
+      "description": "Public support request forms",
+      "critical": false,
+      "state": "unknown",
+      "consecutiveFailures": 0,
+      "note": "Monitoring endpoint is not configured."
+    },
+    {
+      "id": "security-policy",
+      "name": "Security policy",
+      "description": "Public security policy and disclosure guidance",
+      "critical": false,
+      "state": "operational",
+      "consecutiveFailures": 0,
+      "note": null
+    },
+    {
+      "id": "product-services",
+      "name": "Product services",
+      "description": "Public product service availability",
+      "critical": true,
+      "state": "unknown",
+      "consecutiveFailures": 0,
+      "note": "Monitoring endpoint is not configured."
+    }
+  ],
+  "activeIncidents": [],
+  "scheduledMaintenance": [],
+  "links": {
+    "support": "https://attomus.com/support/",
+    "security": "https://attomus.com/security/",
+    "website": "https://attomus.com/"
+  }
+}

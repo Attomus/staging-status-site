@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-26T12:05:37.959Z",
+  "incidents": [
+    {
+      "id": "ATT-STATUS-2026-001",
+      "title": "Support portal response delays",
+      "severity": "degraded",
+      "state": "resolved",
+      "startedAt": "2026-05-28T09:15:00.000Z",
+      "resolvedAt": "2026-05-28T09:52:00.000Z",
+      "affectedComponents": [
+        "support-portal",
+        "support-forms"
+      ],
+      "summary": "Support portal pages responded more slowly than normal. Existing tickets remained available.",
+      "url": "/incidents/ATT-STATUS-2026-001/"
+    }
+  ],
+  "maintenance": [
+    {
+      "id": "ATT-MAINT-2026-001",
+      "title": "Support portal maintenance",
+      "state": "scheduled",
+      "startsAt": "2026-06-12T21:00:00.000Z",
+      "endsAt": "2026-06-12T22:00:00.000Z",
+      "affectedComponents": [
+        "support-portal",
+        "support-forms"
+      ],
+      "expectedImpact": "The support portal may be unavailable for brief periods during the maintenance window.",
+      "summary": "Planned maintenance for the public support portal."
+    }
+  ]
+}
